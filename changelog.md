@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.7
+
+- Fixed Azalea recipes staying enabled when the woodset was off on Fabric.
+- Fixed the Dog music disc appearing in unrelated creative tabs with Cider Core on NeoForge.
+
 ## 2.5.6
 
 - Dedicated servers now load generated recipes during startup, avoiding a second datapack reload on Fabric and NeoForge.
