@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.5.6
+
+- Dedicated servers now load generated recipes during startup, avoiding a second datapack reload on Fabric and NeoForge.
+- Sped up wood stonecutting recipe generation and slab and step recipe lookups.
+- Fixed unnecessary reloads when Vertical Slabs or Steps are disabled.
+- Fixed potion tags failing to load when some custom potions are disabled.
+
 ## 2.5.5
 
 - Fixed an extra datapack reload during world creation
