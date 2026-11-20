@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.8
+
+- Fixed missed ore replacements, including veins that cross chunk borders.
+- Spread Cascading mining work across server ticks to reduce lag spikes.
+- Fixed generated recipe caches being migrated repeatedly.
+- Added Reliable Recipe Viewer support on Fabric 1.21.11, 26.1, 26.2, and 26.3.
+- Fixed Azalea wood generation with CliffTree.
+
 ## 2.5.7
 
 - Fixed Azalea recipes staying enabled when the woodset was off on Fabric.
