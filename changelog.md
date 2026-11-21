@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.9
+
+- Added and organized RRV groups for Vertical Slabs, Steps, and Vertical Steps.
+- Fixed the Dog disc’s RRV category.
+
 ## 2.5.8
 
 - Fixed missed ore replacements, including veins that cross chunk borders.
