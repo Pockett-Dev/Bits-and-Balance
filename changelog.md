@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.11
+
+- Fixed Issue #36
+
 ## 2.5.10
 
 - Fixed Night Vision staying dim after being refreshed.
