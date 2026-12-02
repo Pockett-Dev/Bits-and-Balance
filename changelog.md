@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.10
+
+- Fixed Night Vision staying dim after being refreshed.
+- Fixed a startup crash when Bits and Balance and Shine are installed together.
+- Fixed glass panes and iron bars failing to connect to vertical slabs and assembled vertical steps.
+- Fixed mobs trying to move through vertical slabs and steps, including underwater.
+- Fixed exposed slab and step faces disappearing beside stairs, stonecutters, and other blocks.
+
 ## 2.5.9
 
 - Added and organized RRV groups for Vertical Slabs, Steps, and Vertical Steps.
