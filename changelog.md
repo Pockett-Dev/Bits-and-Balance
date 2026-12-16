@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.6.0
+
+- Added Fabric 26.4 support.
+- Added a blacklist for dynamic slab and step generation.
+- Added Sounds mod compatibility for ore variants.
+- Improved server performance and chunk generation.
+- Fixed Rapid Fire Jump activating under taller ceilings.
+- Fixed Quick Harvesting failing to replant crops.
+- Fixed slab duplication, incorrect textures, drops, and tool durability.
+- Fixed missing azalea sign textures and editor crashes.
+- Fixed Sable compatibility on dedicated servers.
+
 ## 2.5.11
 
 - Fixed Issue #36
