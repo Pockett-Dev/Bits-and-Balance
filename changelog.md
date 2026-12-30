@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.6.1
+
+- Restored missing splash and lingering potion recipes on Fabric 26.3 and 26.4. Returning, Displacement, and Resurfacing can be made splash, and their lingering forms remain blocked without interrupting other bottles in the brewing stand.
+- Fixed identical horizontal slabs splitting without crouching and made KneeSlab and mixed-slab settings apply consistently across slab and step types. (#40)
+- Fixed vertical slabs, steps, and vertical steps placing through entities. (#40)
+- Fixed step rotation when placing against the edge of an existing step. (#40)
+- Fixed duplicate Quark chat icons when Bits and Balance Item Sharing is disabled. (#41)
+
 ## 2.6.0
 
 - Added Fabric 26.4 support.
